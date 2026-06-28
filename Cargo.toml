@@ -1,0 +1,24 @@
+[package]
+name = "timemachineplus"
+version = "1.0.1"
+edition = "2021"
+description = "Apple TimeMachine re-implementation with Rust — supports local disk backup, LAN pull backup, and distributed multi-disk storage."
+
+[dependencies]
+# CLI argument parsing
+clap = { version = "4", features = ["derive"] }
+# Logging
+log = "0.4"
+env_logger = "0.11"
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+# File hashing (MD5, same as original Java impl)
+md-5 = "0.10"
+# Recursive directory walking
+walkdir = "2"
+# Time handling
+chrono = { version = "0.4", features = ["serde"] }
+# System calls for free space detection
+libc = "0.2"

@@ -1,0 +1,29 @@
+# ============================================================
+# TimeMachine Plus Configuration
+# ============================================================
+# Copy this file to config.toml and edit paths for your environment.
+
+# Storage backend type: "json" (default, file-based) or "mysql" (future)
+storage_type = "json"
+
+# Target subdirectory name for backup data
+target_dir_name = "BACKUPDATABASE"
+
+# Log level: error, warn, info, debug, trace
+log_level = "info"
+
+# -----------------------------------------------------------
+# Backup source roots — directories to back up
+# -----------------------------------------------------------
+backup_roots = [
+    "/Users/user2/Documents",
+    # Add more source directories here
+]
+
+# -----------------------------------------------------------
+# Backup target roots — destinations to store backups
+# -----------------------------------------------------------
+target_roots = [
+    "/Volumes/BackupDisk",
+    # Add more target directories here
+]
